@@ -1,0 +1,78 @@
+body {
+    background-image: url(bg\ awan.jpg);
+    background-position: center;
+    background-attachment: scroll ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+h1 {
+    color: brown;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    font-size: 50px;  
+}
+
+h2 {
+    background-color: antiquewhite;
+    color: darkolivegreen;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: left;
+    font-size: 40px;  
+    padding: 8px;
+    display: flex;
+    width: 250px;
+    justify-content: center;
+    text-align: center;
+    margin: 20px;
+}
+
+h3 {
+  background-color: antiquewhite;
+  color: darkgoldenrod;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  padding: 18px;
+  width: 250px;
+  margin: 20px;
+  justify-content: center;
+  text-align: center;
+}
+
+div.polaroid {
+  width: 500px;
+  background-color: white;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  margin: 20px;
+  padding: 20px 20px 25px;
+}
+
+img {width: 100%}
+
+div.container {
+  text-align: center;
+  padding: 10px 20px;
+}
+
+#source-border {
+  padding: 15px;
+  width: 250px;
+  margin: 20px;
+}
+
+#source-border .source {
+  font-size: 20px;
+  color: darkred;
+  font-weight: bold;
+  margin: 20px;
+  margin-bottom: 10px;
+
+}
+
+
+#source-border li a {
+  color: whitesmoke;
+  text-decoration: none;
+  font-weight: bold 
+}
+

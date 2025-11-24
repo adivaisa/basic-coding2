@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>table n form</title>
+    <link rel="stylesheet" href="tabel.css">
+
+     <style> 
+	table, th, td {
+		border: solid 1px rgb(72, 62, 62);
+	}
+</style>
+</head>
+    
+<body>
+  <div class="box">
+<h1>対戦結果</h1>
+       <h2>第73回JABA九州大会</h2>
+       <h3>2021年5月9日(日) 9:00 </h3>
+<h3>試合会場 ：オーヴィジョンスタジアム下関</h3>
+    <table style="width: 80%;">
+  <tr>
+    <th>チーム名</th>
+    <td>1</td>
+    <td>2</td>
+    <td>3</td>
+    <td>4</td>
+    <td>5</td>
+    <td>6</td>
+    <td>7</td>
+    <td>8</td>
+    <td>9</td>
+    <td>計</td>
+  </tr>
+  <tr>
+    <th>パナソク</th>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>1</td>
+    <td>0</td>
+    <td>3</td>
+    <td>0</td>
+    <td>3</td>
+    <td>7</td>
+  </tr>
+  <tr>
+    <th>Honda熊本</th>
+    <td>0</td>
+    <td>1</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+    <td>0</td>
+  </tr>
+</table>
+<br>
+
+
+   <table style="width: 80%;">
+	<tr>
+		<th rowspan="2" > バッテリー </th>
+        <td colspan="5"> Honda熊本</td>
+        <td colspan="5"> パナソニック</td>
+        </tr>
+        <tr>
+            <td colspan="5"> 投手：島袋、福田、横川、内田、高山、中津
+捕手：竹葉</td>
+    <td colspan="5">投手：榎本 捕手：川上 </td>
+    </tr>
+
+</table>
+
+
+<br>
+<h1>お問い合わせ</h1>
+<form>
+    <label for="lname">お名前 [必須] :</label>
+	<input type="text" id="lname" name="lname"><br><br>
+	<label for="email">メールアドレス [必須] :</label>
+  <input type="email" id="email" name="email"><br><br>
+    <label for="telephone">電話番号[任意] :</label>
+	<input type="text" id="telphone" name="telephone"><br><br>
+	<label for="dropdown">ご用件 [必須] : </label>
+	<select id="dropdown" name="cars">
+		<option value="volvo">選択してください</option>
+		<option value="saab">書籍についてのご質問(個人のお客様)</option>
+		<option value="fiat">書籍についてのご質問(取次・書店様)</option>
+		<option value="audi">書籍についてのご質問(メディア関係者様) </option>
+        <option value="saab">アルバイト・パートに関するお問い合わせ</option>
+		<option value="fiat">仕事のご依頼・お問い合わせ</option>
+		<option value="audi">外部スタッフのご希望(フリーの方、制作会社様) </option>
+        <option value="audi">その他のお問合せ</option>
+	</select>
+	<br><br>
+   <label for="komentar">お問いせ内容 [必須]合わ</label>
+<textarea name="komentar" id="komentar"></textarea></textarea>
+<br><br>
+    <input type="submit"> 
+
+</form>
+</div>
+    
+    
+</body>
+</html>
